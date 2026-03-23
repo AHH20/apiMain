@@ -1,0 +1,373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\api-reyes-final-main\\api-reyes-final-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\dto\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:dto\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\basededatos\\arscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:basededatos\\arscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\models\\productoentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:models\\productoentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\services\\interface\\iproductoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:services\\interface\\iproductoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\services\\interface\\iimagenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:services\\interface\\iimagenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\services\\implementations\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:services\\implementations\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\repositories\\interface\\iproductorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:repositories\\interface\\iproductorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\repositories\\implementations\\productorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:repositories\\implementations\\productorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\dto\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:dto\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\services\\interface\\ipedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:services\\interface\\ipedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\repositories\\interface\\iproveedorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:repositories\\interface\\iproveedorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\dto\\proveedordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:dto\\proveedordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\services\\interface\\iproveedorservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:services\\interface\\iproveedorservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\repositories\\implementations\\proveedorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:repositories\\implementations\\proveedorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|d:\\api-reyes-final-main\\api-reyes-final-main\\services\\implementations\\entregaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D466A0C-107C-C5D0-6006-37B9C3F93663}|AbarrotesRS.csproj|solutionrelative:services\\implementations\\entregaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\DTO\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\LoginDTO.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\DTO\\LoginDTO.cs",
+              "RelativeToolTip": "DTO\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T06:12:44.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoginController.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Controllers\\LoginController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T06:09:50.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsuarioController.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAuwHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T05:59:37.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuarioDTO.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\DTO\\UsuarioDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\UsuarioDTO.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\DTO\\UsuarioDTO.cs",
+              "RelativeToolTip": "DTO\\UsuarioDTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T05:55:02.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T05:39:52.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductoEntity.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\Models\\ProductoEntity.cs",
+              "RelativeDocumentMoniker": "Models\\ProductoEntity.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\Models\\ProductoEntity.cs",
+              "RelativeToolTip": "Models\\ProductoEntity.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAywBkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T05:39:22.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IProductoService.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\Services\\Interface\\IProductoService.cs",
+              "RelativeDocumentMoniker": "Services\\Interface\\IProductoService.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\Services\\Interface\\IProductoService.cs",
+              "RelativeToolTip": "Services\\Interface\\IProductoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T05:38:50.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IImagenService.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\Services\\Interface\\IImagenService.cs",
+              "RelativeDocumentMoniker": "Services\\Interface\\IImagenService.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\Services\\Interface\\IImagenService.cs",
+              "RelativeToolTip": "Services\\Interface\\IImagenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T05:38:34.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductoService.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\Services\\Implementations\\ProductoService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\ProductoService.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\Services\\Implementations\\ProductoService.cs",
+              "RelativeToolTip": "Services\\Implementations\\ProductoService.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAIwG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T05:37:54.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArsContext.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\BasedeDatos\\ArsContext.cs",
+              "RelativeDocumentMoniker": "BasedeDatos\\ArsContext.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\BasedeDatos\\ArsContext.cs",
+              "RelativeToolTip": "BasedeDatos\\ArsContext.cs",
+              "ViewState": "AgIAAKwCAAAAAAAAAAAIwLcCAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T05:33:26.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-19T03:19:20.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductoRepository.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\Repositories\\Interface\\IProductoRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interface\\IProductoRepository.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\Repositories\\Interface\\IProductoRepository.cs",
+              "RelativeToolTip": "Repositories\\Interface\\IProductoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T05:37:35.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductoController.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\Controllers\\ProductoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductoController.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\Controllers\\ProductoController.cs",
+              "RelativeToolTip": "Controllers\\ProductoController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T05:36:48.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductoRepository.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\Repositories\\Implementations\\ProductoRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\ProductoRepository.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\Repositories\\Implementations\\ProductoRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\ProductoRepository.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAIwJQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T05:36:06.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductoDTO.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\DTO\\ProductoDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\ProductoDTO.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\DTO\\ProductoDTO.cs",
+              "RelativeToolTip": "DTO\\ProductoDTO.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T05:34:21.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-21T05:31:46.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IPedidoService.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\Services\\Interface\\IPedidoService.cs",
+              "RelativeDocumentMoniker": "Services\\Interface\\IPedidoService.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\Services\\Interface\\IPedidoService.cs",
+              "RelativeToolTip": "Services\\Interface\\IPedidoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T07:05:37.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProveedorDTO.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\DTO\\ProveedorDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\ProveedorDTO.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\DTO\\ProveedorDTO.cs",
+              "RelativeToolTip": "DTO\\ProveedorDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T03:38:22.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProveedorRepository.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\Repositories\\Implementations\\ProveedorRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\ProveedorRepository.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\Repositories\\Implementations\\ProveedorRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\ProveedorRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T03:36:53.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IProveedorServices.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\Services\\Interface\\IProveedorServices.cs",
+              "RelativeDocumentMoniker": "Services\\Interface\\IProveedorServices.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\Services\\Interface\\IProveedorServices.cs",
+              "RelativeToolTip": "Services\\Interface\\IProveedorServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T04:18:51.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IProveedorRepository.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\Repositories\\Interface\\IProveedorRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interface\\IProveedorRepository.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\Repositories\\Interface\\IProveedorRepository.cs",
+              "RelativeToolTip": "Repositories\\Interface\\IProveedorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T04:19:45.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EntregaService.cs",
+              "DocumentMoniker": "D:\\api-reyes-final-main\\api-reyes-final-main\\Services\\Implementations\\EntregaService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\EntregaService.cs",
+              "ToolTip": "D:\\api-reyes-final-main\\api-reyes-final-main\\Services\\Implementations\\EntregaService.cs",
+              "RelativeToolTip": "Services\\Implementations\\EntregaService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBoAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T03:29:20.455Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+@AbarrotesRS_HostAddress = http://localhost:5027
+
+GET {{AbarrotesRS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
